@@ -1,0 +1,6 @@
+
+/* Tailwind Core */
+@import "tailwindcss";
+
+/* Plugins */
+@plugin "daisyui";
